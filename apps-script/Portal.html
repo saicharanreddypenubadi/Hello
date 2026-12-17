@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html><head><base target="_top"><meta charset="utf-8">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#191919;--mut:#666;--line:#e3e5e8;--acc:#257de0;--ok:#008a17;--err:#c4332f}
+@media(prefers-color-scheme:dark){:root{--bg:#121212;--card:#1c1c1c;--ink:#efefef;--mut:#9c9c9c;--line:#333;--acc:#338ced;--ok:#0aac23;--err:#eb6263}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:560px;margin:0 auto;padding:24px 16px 48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-top:16px}
+h1{font-size:22px;margin:0}p.sub{color:var(--mut);margin:4px 0 0}
+label{display:block;font-weight:600;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+button{background:var(--acc);color:#fff;border:0;border-radius:8px;padding:11px 18px;font:inherit;font-weight:600;cursor:pointer;margin-top:16px}
+button:disabled{opacity:.5;cursor:wait}button.ghost{background:none;color:var(--acc);padding:11px 0;margin-left:12px}
+.msg{margin-top:12px;font-weight:600}.err{color:var(--err)}.ok{color:var(--ok)}
+.stars{display:flex;gap:6px}.stars input{position:absolute;opacity:0;width:0}
+.stars label{margin:0;width:44px;height:44px;border:1px solid var(--line);border-radius:8px;display:grid;place-items:center;cursor:pointer;font-weight:600}
+.stars input:checked+label{background:var(--acc);color:#fff;border-color:var(--acc)}
+.stars input:focus-visible+label{outline:2px solid var(--acc);outline-offset:2px}
+.hint{font-size:13px;color:var(--mut);display:flex;justify-content:space-between;width:278px}
+[hidden]{display:none!important}
+</style></head><body><main>
+<h1>Course feedback</h1><p class="sub">Tell us how each module is going. Takes about a minute.</p>
+
+<form id="f1" class="card">
+  <label for="email">Registered email</label>
+  <input id="email" type="email" autocomplete="email" required placeholder="you@example.com">
+  <button id="go">Continue</button><div id="m1" class="msg err" role="alert"></div>
+</form>
+
+<form id="f2" class="card" hidden>
+  <div><strong id="who"></strong><button type="button" class="ghost" id="chg">Not you?</button></div>
+  <label for="mod">Module</label><select id="mod" required></select>
+  <div id="rates"></div>
+  <label for="liked">What did you like? <span style="font-weight:400;color:var(--mut)">(optional)</span></label>
+  <textarea id="liked" rows="2" maxlength="500"></textarea>
+  <label for="improve">What can be improved? <span style="font-weight:400;color:var(--mut)">(optional)</span></label>
+  <textarea id="improve" rows="2" maxlength="500"></textarea>
+  <button id="send">Submit feedback</button><div id="m2" class="msg" role="alert"></div>
+</form>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)}, S={};
+var Q=[['teaching','Teaching quality'],['content','Content'],['pace','Pace'],['overall','Overall']];
+$('rates').innerHTML=Q.map(function(q){return '<label>'+q[1]+'</label><div class="stars" role="radiogroup" aria-label="'+q[1]+'">'+
+ [1,2,3,4,5].map(function(n){return '<input type="radio" name="'+q[0]+'" id="'+q[0]+n+'" value="'+n+'" required><label for="'+q[0]+n+'">'+n+'</label>'}).join('')+
+ '</div><div class="hint"><span>Poor</span><span>Excellent</span></div>'}).join('');
+function run(fn,arg,ok,btn){btn.disabled=true;google.script.run.withSuccessHandler(function(r){btn.disabled=false;ok(r)})
+ .withFailureHandler(function(e){btn.disabled=false;ok({ok:false,error:'Something went wrong. Please try again.'})})[fn](arg)}
+$('f1').onsubmit=function(e){e.preventDefault();$('m1').textContent='';
+ run('lookupLearner',$('email').value,function(r){
+  if(!r.ok){$('m1').textContent=r.error;return}
+  S=r;$('who').textContent=r.name+' · '+r.batch;$('f1').hidden=true;$('f2').hidden=false;drawMods()},$('go'))};
+function drawMods(){$('mod').innerHTML=S.modules.map(function(m){
+ return '<option value="'+m.module+'">'+m.module+' — '+m.trainer+(m.submitted?' (submitted · will update)':'')+'</option>'}).join('')}
+$('chg').onclick=function(){$('f2').hidden=true;$('f1').hidden=false;$('f2').reset();$('m2').textContent=''};
+$('f2').onsubmit=function(e){e.preventDefault();var p={email:$('email').value,module:$('mod').value,liked:$('liked').value,improve:$('improve').value};
+ Q.forEach(function(q){p[q[0]]=document.querySelector('input[name='+q[0]+']:checked').value});
+ run('submitFeedback',p,function(r){var m=$('m2');m.className='msg '+(r.ok?'ok':'err');
+  m.textContent=r.ok?(r.updated?'Updated — thank you!':'Thank you! Feedback received.'):r.error;
+  if(r.ok){S.modules.forEach(function(x){if(x.module===p.module)x.submitted=true});drawMods();$('mod').value=p.module;
+   $('f2').reset();$('mod').value=p.module}},$('send'))};
+</script></body></html>

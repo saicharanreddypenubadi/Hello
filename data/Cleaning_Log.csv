@@ -1,0 +1,14 @@
+Rule,Rows affected,Action
+Rows in source,473,Feedback_Responses data rows
+Email: trim spaces / lowercase,5,Normalised so the registered-email join works
+Module: spelling / case / spacing,5,"Mapped to the canonical name in Batch_Modules (e.g. ""DeepLearning"" -> ""Deep Learning"")"
+Timestamp: mixed formats,6,"dd/mm/yyyy, ISO and ""Mon dd, yyyy hh:mm AM"" all parsed to YYYY-MM-DD HH:MM (slash dates are day-first: values such as 24/10 only work that way)"
+"Ratings: out of range (0, 6)",2,"Value blanked, row kept; the other ratings still count"
+Ratings: blank after cleaning (missing or blanked),4,Left blank; averages ignore blanks rather than treating them as 0
+Rejected: Exact duplicate submission,5,"Moved to Rejected sheet with the reason, not deleted"
+Rejected: Missing email,4,"Moved to Rejected sheet with the reason, not deleted"
+Rejected: Email not registered,4,"Moved to Rejected sheet with the reason, not deleted"
+Rejected: Superseded by a later resubmission,4,"Moved to Rejected sheet with the reason, not deleted"
+Rejected: Module not in learner's batch,3,"Moved to Rejected sheet with the reason, not deleted"
+Clean rows,453,Feedback_Clean
+Trainer / Batch / Course,453,"Looked up from Learners, Batches, Batch_Modules via email + module"

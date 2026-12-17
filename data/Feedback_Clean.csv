@@ -1,0 +1,454 @@
+Timestamp,Email,Learner,Batch,Course,Module,Trainer,Teaching,Content,Pace,Overall,Liked,Improve
+2026-10-12 10:19,arjun.sharma@example.com,Arjun Sharma,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,4.0,3.0,4.0,Live coding helped a lot,"Too much theory, less practice"
+2026-10-12 11:40,aditya.iyer@example.com,Aditya Iyer,DS-OCT26,Data Science,Python Basics,Ananya Rao,3.0,4.0,4.0,3.0,Liked the quiz at the end,Share assignment solutions
+2026-10-12 11:56,diya.chowdary@example.com,Diya Chowdary,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,4.0,2.0,3.0,3.0,Clear explanations with examples,Share assignment solutions
+2026-10-12 12:05,nikhil.verma@example.com,Nikhil Verma,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,5.0,5.0,5.0,5.0,Hands-on exercises were useful,Need recordings shared earlier
+2026-10-12 14:15,diya.kumar@example.com,Diya Kumar,DS-OCT26,Data Science,Python Basics,Ananya Rao,5.0,5.0,5.0,5.0,,More practice problems please
+2026-10-12 14:18,nikhil.gupta@example.com,Nikhil Gupta,DM-OCT26,Digital Marketing,SEO,Priya Menon,5.0,3.0,3.0,4.0,Trainer answered all doubts,"Too much theory, less practice"
+2026-10-12 14:51,swathi.mehta@example.com,Swathi Mehta,DM-OCT26,Digital Marketing,SEO,Priya Menon,3.0,4.0,3.0,3.0,,Need recordings shared earlier
+2026-10-12 15:03,karan.das@example.com,Karan Das,DM-OCT26,Digital Marketing,SEO,Priya Menon,5.0,3.0,4.0,4.0,Interactive session,
+2026-10-12 15:06,meera.das@example.com,Meera Das,DM-OCT26,Digital Marketing,SEO,Priya Menon,3.0,4.0,3.0,3.0,Clear explanations with examples,
+2026-10-12 15:24,varun.shetty@example.com,Varun Shetty,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,5.0,4.0,4.0,5.0,Notes and slides were well organised,Audio was not clear at times
+2026-10-12 16:07,kavya.verma@example.com,Kavya Verma,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,3.0,2.0,3.0,2.0,Notes and slides were well organised,Content felt outdated
+2026-10-12 16:22,yash.naidu@example.com,Yash Naidu,DM-OCT26,Digital Marketing,SEO,Priya Menon,4.0,5.0,3.0,4.0,Live coding helped a lot,"Too much theory, less practice"
+2026-10-12 16:45,arjun.kumar@example.com,Arjun Kumar,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,5.0,4.0,5.0,Clear explanations with examples,More practice problems please
+2026-10-12 16:55,pranav.reddy@example.com,Pranav Reddy,DM-OCT26,Digital Marketing,SEO,Priya Menon,4.0,3.0,4.0,3.0,Liked the quiz at the end,"Too much theory, less practice"
+2026-10-12 17:04,tejas.naidu@example.com,Tejas Naidu,DS-OCT26,Data Science,Python Basics,Ananya Rao,5.0,4.0,5.0,4.0,Live coding helped a lot,
+2026-10-12 17:34,harsh.mehta@example.com,Harsh Mehta,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,3.0,3.0,4.0,Liked the quiz at the end,
+2026-10-12 17:43,lavanya.singh@example.com,Lavanya Singh,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,3.0,4.0,4.0,3.0,Clear explanations with examples,Session was too fast
+2026-10-12 17:49,karan.patel@example.com,Karan Patel,DS-OCT26,Data Science,Python Basics,Ananya Rao,5.0,5.0,3.0,4.0,Trainer answered all doubts,"Too much theory, less practice"
+2026-10-12 17:51,swathi.iyer@example.com,Swathi Iyer,DS-OCT26,Data Science,Python Basics,Ananya Rao,4.0,5.0,3.0,4.0,Interactive session,Audio was not clear at times
+2026-10-12 18:05,karan.shetty@example.com,Karan Shetty,DM-OCT26,Digital Marketing,SEO,Priya Menon,3.0,,2.0,3.0,Notes and slides were well organised,
+2026-10-12 19:30,swathi.bose@example.com,Swathi Bose,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,3.0,3.0,4.0,4.0,Trainer answered all doubts,"Too much theory, less practice"
+2026-10-12 19:39,pranav.gupta@example.com,Pranav Gupta,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,3.0,5.0,4.0,Clear explanations with examples,Session was too fast
+2026-10-12 20:29,aarav.chowdary@example.com,Aarav Chowdary,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,5.0,5.0,5.0,Liked the quiz at the end,Share assignment solutions
+2026-10-12 20:31,ritika.kumar@example.com,Ritika Kumar,DM-OCT26,Digital Marketing,SEO,Priya Menon,4.0,4.0,4.0,4.0,Hands-on exercises were useful,Session was too fast
+2026-10-12 20:43,gautham.reddy@example.com,Gautham Reddy,DM-OCT26,Digital Marketing,SEO,Priya Menon,3.0,4.0,3.0,4.0,Interactive session,
+2026-10-12 21:09,pallavi.sharma@example.com,Pallavi Sharma,DM-OCT26,Digital Marketing,SEO,Priya Menon,4.0,3.0,3.0,3.0,Hands-on exercises were useful,"Too much theory, less practice"
+2026-10-12 21:21,shruti.kulkarni@example.com,Shruti Kulkarni,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,5.0,4.0,3.0,4.0,Notes and slides were well organised,
+2026-10-12 21:36,harsh.singh@example.com,Harsh Singh,DM-OCT26,Digital Marketing,SEO,Priya Menon,3.0,3.0,3.0,3.0,Interactive session,More practice problems please
+2026-10-12 21:59,yash.kulkarni@example.com,Yash Kulkarni,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,5.0,5.0,3.0,4.0,Clear explanations with examples,Share assignment solutions
+2026-10-13 00:47,sanjana.kumar@example.com,Sanjana Kumar,DS-OCT26,Data Science,Python Basics,Ananya Rao,4.0,4.0,4.0,4.0,Hands-on exercises were useful,Share assignment solutions
+2026-10-13 10:30,divya.joshi@example.com,Divya Joshi,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,4.0,4.0,4.0,4.0,Interactive session,"Too much theory, less practice"
+2026-10-13 10:38,tejas.verma@example.com,Tejas Verma,DS-OCT26,Data Science,Python Basics,Ananya Rao,4.0,5.0,3.0,4.0,Interactive session,Audio was not clear at times
+2026-10-13 11:40,tejas.rao@example.com,Tejas Rao,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,3.0,4.0,3.0,3.0,Liked the quiz at the end,More practice problems please
+2026-10-13 11:50,anjali.patel@example.com,Anjali Patel,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,3.0,5.0,4.0,4.0,Liked the quiz at the end,"Too much theory, less practice"
+2026-10-13 12:21,bhavya.sharma@example.com,Bhavya Sharma,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,4.0,3.0,3.0,3.0,Live coding helped a lot,"Too much theory, less practice"
+2026-10-13 12:25,yash.rao@example.com,Yash Rao,DS-OCT26,Data Science,Python Basics,Ananya Rao,5.0,4.0,4.0,4.0,Good real-world case studies,Audio was not clear at times
+2026-10-13 13:29,ishita.sharma@example.com,Ishita Sharma,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,5.0,4.0,4.0,4.0,Notes and slides were well organised,"Too much theory, less practice"
+2026-10-13 13:47,ishita.bose@example.com,Ishita Bose,DS-OCT26,Data Science,Python Basics,Ananya Rao,3.0,4.0,4.0,3.0,Notes and slides were well organised,Audio was not clear at times
+2026-10-13 14:13,rahul.shetty@example.com,Rahul Shetty,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,3.0,4.0,3.0,3.0,Live coding helped a lot,Explain concepts more slowly
+2026-10-13 14:35,sanjana.rao@example.com,Sanjana Rao,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,5.0,3.0,3.0,4.0,,Share assignment solutions
+2026-10-13 14:56,shruti.gupta@example.com,Shruti Gupta,DM-OCT26,Digital Marketing,SEO,Priya Menon,5.0,4.0,2.0,4.0,Trainer answered all doubts,Share assignment solutions
+2026-10-13 16:58,rahul.chowdary@example.com,Rahul Chowdary,DM-OCT26,Digital Marketing,SEO,Priya Menon,3.0,4.0,5.0,4.0,Liked the quiz at the end,Explain concepts more slowly
+2026-10-13 18:10,yash.chowdary@example.com,Yash Chowdary,DS-OCT26,Data Science,Python Basics,Ananya Rao,5.0,4.0,5.0,5.0,Live coding helped a lot,Need recordings shared earlier
+2026-10-13 19:02,nandini.sharma@example.com,Nandini Sharma,DS-OCT26,Data Science,Python Basics,Ananya Rao,5.0,4.0,4.0,4.0,Clear explanations with examples,Session was too fast
+2026-10-13 19:47,lavanya.shetty@example.com,Lavanya Shetty,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,4.0,4.0,2.0,3.0,Good real-world case studies,"Too much theory, less practice"
+2026-10-13 19:55,sneha.chowdary@example.com,Sneha Chowdary,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,3.0,3.0,3.0,3.0,Notes and slides were well organised,Explain concepts more slowly
+2026-10-13 19:58,swathi.pillai@example.com,Swathi Pillai,DS-OCT26,Data Science,Python Basics,Ananya Rao,4.0,3.0,4.0,4.0,Hands-on exercises were useful,Session was too fast
+2026-10-13 20:09,nikhil.joshi@example.com,Nikhil Joshi,DS-OCT26,Data Science,Python Basics,Ananya Rao,4.0,4.0,4.0,4.0,,Audio was not clear at times
+2026-10-13 20:24,pranav.joshi@example.com,Pranav Joshi,DS-OCT26,Data Science,Python Basics,Ananya Rao,5.0,4.0,4.0,4.0,,Session was too fast
+2026-10-13 21:04,mohit.patel@example.com,Mohit Patel,DS-OCT26,Data Science,Python Basics,Ananya Rao,4.0,4.0,4.0,4.0,Notes and slides were well organised,More practice problems please
+2026-10-13 21:19,pooja.shetty@example.com,Pooja Shetty,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,4.0,3.0,3.0,,Session was too fast
+2026-10-13 21:22,anjali.naidu@example.com,Anjali Naidu,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,5.0,4.0,3.0,4.0,Trainer answered all doubts,Start on time
+2026-10-14 12:07,arjun.naidu@example.com,Arjun Naidu,DS-OCT26,Data Science,Python Basics,Ananya Rao,4.0,4.0,3.0,4.0,Liked the quiz at the end,
+2026-10-14 12:59,karan.verma@example.com,Karan Verma,DM-OCT26,Digital Marketing,SEO,Priya Menon,4.0,3.0,4.0,3.0,Notes and slides were well organised,Start on time
+2026-10-14 13:41,diya.patel@example.com,Diya Patel,DM-OCT26,Digital Marketing,SEO,Priya Menon,3.0,5.0,4.0,4.0,Good real-world case studies,Audio was not clear at times
+2026-10-14 13:47,vivek.das@example.com,Vivek Das,DS-OCT26,Data Science,Python Basics,Ananya Rao,5.0,4.0,5.0,5.0,,"Too much theory, less practice"
+2026-10-14 14:49,mohit.iyer@example.com,Mohit Iyer,DM-OCT26,Digital Marketing,SEO,Priya Menon,5.0,3.0,2.0,3.0,Liked the quiz at the end,More practice problems please
+2026-10-14 14:51,siddharth.joshi@example.com,Siddharth Joshi,DM-OCT26,Digital Marketing,SEO,Priya Menon,5.0,3.0,3.0,4.0,Clear explanations with examples,Session was too fast
+2026-10-14 15:45,siddharth.rao@example.com,Siddharth Rao,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,4.0,3.0,4.0,3.0,Interactive session,Audio was not clear at times
+2026-10-14 15:59,divya.sharma@example.com,Divya Sharma,DM-OCT26,Digital Marketing,SEO,Priya Menon,3.0,3.0,4.0,3.0,Liked the quiz at the end,"Too much theory, less practice"
+2026-10-14 17:40,varun.chowdary@example.com,Varun Chowdary,DM-OCT26,Digital Marketing,SEO,Priya Menon,4.0,4.0,,4.0,Clear explanations with examples,Share assignment solutions
+2026-10-14 17:50,arjun.patel@example.com,Arjun Patel,DM-OCT26,Digital Marketing,SEO,Priya Menon,4.0,4.0,3.0,4.0,Trainer answered all doubts,More practice problems please
+2026-10-14 18:06,sanjana.kulkarni@example.com,Sanjana Kulkarni,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,4.0,2.0,3.0,3.0,Good real-world case studies,Audio was not clear at times
+2026-10-14 18:36,aarav.kumar@example.com,Aarav Kumar,DS-OCT26,Data Science,Python Basics,Ananya Rao,5.0,3.0,3.0,4.0,,Start on time
+2026-10-14 19:22,sneha.reddy@example.com,Sneha Reddy,DS-OCT26,Data Science,Python Basics,Ananya Rao,4.0,5.0,3.0,4.0,Good real-world case studies,Share assignment solutions
+2026-10-14 20:56,manish.kumar@example.com,Manish Kumar,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,3.0,3.0,3.0,3.0,Clear explanations with examples,Start on time
+2026-10-14 21:53,pooja.pillai@example.com,Pooja Pillai,DS-OCT26,Data Science,Python Basics,Ananya Rao,5.0,5.0,4.0,5.0,Clear explanations with examples,"Too much theory, less practice"
+2026-10-15 10:09,gautham.gupta@example.com,Gautham Gupta,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,4.0,3.0,3.0,3.0,Clear explanations with examples,
+2026-10-15 10:15,harsh.sharma@example.com,Harsh Sharma,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,4.0,4.0,4.0,4.0,Live coding helped a lot,
+2026-10-15 10:55,abhinav.sharma@example.com,Abhinav Sharma,DS-OCT26,Data Science,Python Basics,Ananya Rao,4.0,3.0,4.0,4.0,Hands-on exercises were useful,Session was too fast
+2026-10-15 11:25,pooja.kulkarni@example.com,Pooja Kulkarni,DS-OCT26,Data Science,Python Basics,Ananya Rao,4.0,4.0,3.0,4.0,Clear explanations with examples,"Too much theory, less practice"
+2026-10-15 11:47,meera.iyer@example.com,Meera Iyer,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,5.0,4.0,4.0,Notes and slides were well organised,Explain concepts more slowly
+2026-10-15 12:38,harsh.kumar@example.com,Harsh Kumar,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,3.0,4.0,4.0,Good real-world case studies,
+2026-10-15 13:24,abhinav.iyer@example.com,Abhinav Iyer,DM-OCT26,Digital Marketing,SEO,Priya Menon,4.0,3.0,4.0,4.0,Good real-world case studies,Need recordings shared earlier
+2026-10-15 13:41,riya.kulkarni@example.com,Riya Kulkarni,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,3.0,3.0,2.0,3.0,Hands-on exercises were useful,Audio was not clear at times
+2026-10-15 13:53,pooja.joshi@example.com,Pooja Joshi,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,3.0,3.0,3.0,3.0,Clear explanations with examples,Audio was not clear at times
+2026-10-15 14:00,vivek.verma@example.com,Vivek Verma,DS-OCT26,Data Science,Python Basics,Ananya Rao,5.0,4.0,4.0,4.0,Good real-world case studies,More practice problems please
+2026-10-15 14:21,rohan.naidu@example.com,Rohan Naidu,DM-OCT26,Digital Marketing,SEO,Priya Menon,5.0,4.0,4.0,4.0,Liked the quiz at the end,Audio was not clear at times
+2026-10-15 16:58,manish.singh@example.com,Manish Singh,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,3.0,4.0,4.0,3.0,Live coding helped a lot,Share assignment solutions
+2026-10-15 17:13,sai.singh@example.com,Sai Singh,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,3.0,4.0,4.0,4.0,Clear explanations with examples,Audio was not clear at times
+2026-10-15 17:15,abhinav.mehta@example.com,Abhinav Mehta,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,3.0,5.0,4.0,Liked the quiz at the end,More practice problems please
+2026-10-15 17:36,pooja.kumar@example.com,Pooja Kumar,DM-OCT26,Digital Marketing,SEO,Priya Menon,5.0,3.0,4.0,4.0,Clear explanations with examples,Explain concepts more slowly
+2026-10-15 18:05,lavanya.gupta@example.com,Lavanya Gupta,DS-OCT26,Data Science,Python Basics,Ananya Rao,4.0,4.0,4.0,4.0,Good real-world case studies,Session was too fast
+2026-10-15 18:57,lavanya.iyer@example.com,Lavanya Iyer,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,4.0,4.0,4.0,,Session was too fast
+2026-10-15 19:06,pranav.naidu@example.com,Pranav Naidu,DM-OCT26,Digital Marketing,SEO,Priya Menon,3.0,3.0,4.0,4.0,Hands-on exercises were useful,Start on time
+2026-10-15 20:12,kavya.reddy@example.com,Kavya Reddy,AI-OCT26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,4.0,3.0,4.0,Interactive session,More practice problems please
+2026-10-15 20:16,swathi.singh@example.com,Swathi Singh,DS-OCT26,Data Science,Python Basics,Ananya Rao,4.0,4.0,5.0,5.0,Interactive session,Need recordings shared earlier
+2026-10-15 20:35,shruti.bose@example.com,Shruti Bose,DM-OCT26,Digital Marketing,SEO,Priya Menon,5.0,5.0,4.0,5.0,Interactive session,
+2026-10-15 21:20,siddharth.reddy@example.com,Siddharth Reddy,FS-OCT26,Full Stack Development,HTML & CSS,Rahul Sharma,5.0,2.0,2.0,3.0,Notes and slides were well organised,Start on time
+2026-10-15 21:33,harsh.patel@example.com,Harsh Patel,DM-OCT26,Digital Marketing,SEO,Priya Menon,3.0,3.0,4.0,3.0,Interactive session,Start on time
+2026-10-22 10:28,pooja.pillai@example.com,Pooja Pillai,DS-OCT26,Data Science,Statistics,Vikram Iyer,4.0,4.0,3.0,4.0,Hands-on exercises were useful,Need recordings shared earlier
+2026-10-22 12:20,sneha.chowdary@example.com,Sneha Chowdary,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,5.0,3.0,3.0,3.0,Notes and slides were well organised,Explain concepts more slowly
+2026-10-22 12:34,rahul.sharma@example.com,Rahul Sharma,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,3.0,2.0,3.0,3.0,Hands-on exercises were useful,"Too much theory, less practice"
+2026-10-22 13:26,yash.chowdary@example.com,Yash Chowdary,DS-OCT26,Data Science,Statistics,Vikram Iyer,4.0,5.0,3.0,4.0,Clear explanations with examples,Session was too fast
+2026-10-22 13:27,lavanya.singh@example.com,Lavanya Singh,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,3.0,4.0,2.0,3.0,Clear explanations with examples,"Too much theory, less practice"
+2026-10-22 13:34,siddharth.gupta@example.com,Siddharth Gupta,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,4.0,3.0,3.0,3.0,,"Too much theory, less practice"
+2026-10-22 14:48,karan.singh@example.com,Karan Singh,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,4.0,3.0,2.0,3.0,Live coding helped a lot,Session was too fast
+2026-10-22 14:48,harsh.singh@example.com,Harsh Singh,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,3.0,3.0,3.0,3.0,Liked the quiz at the end,Share assignment solutions
+2026-10-22 15:38,sneha.rao@example.com,Sneha Rao,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,4.0,3.0,2.0,3.0,Good real-world case studies,Start on time
+2026-10-22 16:01,shruti.bose@example.com,Shruti Bose,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,4.0,3.0,3.0,3.0,Live coding helped a lot,Audio was not clear at times
+2026-10-22 16:22,gautham.gupta@example.com,Gautham Gupta,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,4.0,3.0,2.0,3.0,Notes and slides were well organised,"Too much theory, less practice"
+2026-10-22 16:40,arjun.naidu@example.com,Arjun Naidu,DS-OCT26,Data Science,Statistics,Vikram Iyer,4.0,4.0,3.0,3.0,Good real-world case studies,
+2026-10-22 17:43,siddharth.joshi@example.com,Siddharth Joshi,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,3.0,2.0,4.0,3.0,,Share assignment solutions
+2026-10-22 17:49,varun.chowdary@example.com,Varun Chowdary,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,3.0,3.0,2.0,3.0,Notes and slides were well organised,Need recordings shared earlier
+2026-10-22 17:58,nikhil.gupta@example.com,Nikhil Gupta,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,4.0,3.0,3.0,4.0,,Need recordings shared earlier
+2026-10-22 18:02,lavanya.gupta@example.com,Lavanya Gupta,DS-OCT26,Data Science,Statistics,Vikram Iyer,4.0,3.0,4.0,4.0,Hands-on exercises were useful,Share assignment solutions
+2026-10-22 18:07,siddharth.mehta@example.com,Siddharth Mehta,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,2.0,4.0,3.0,3.0,Trainer answered all doubts,Need recordings shared earlier
+2026-10-22 18:35,nikhil.verma@example.com,Nikhil Verma,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,3.0,3.0,3.0,3.0,Good real-world case studies,Share assignment solutions
+2026-10-22 18:44,arjun.kumar@example.com,Arjun Kumar,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,3.0,4.0,3.0,3.0,Clear explanations with examples,Audio was not clear at times
+2026-10-22 21:12,rohan.naidu@example.com,Rohan Naidu,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,3.0,3.0,3.0,3.0,Live coding helped a lot,"Too much theory, less practice"
+2026-10-22 21:28,lavanya.reddy@example.com,Lavanya Reddy,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,5.0,3.0,2.0,3.0,Live coding helped a lot,More practice problems please
+2026-10-22 21:42,yash.kulkarni@example.com,Yash Kulkarni,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,2.0,2.0,2.0,2.0,Live coding helped a lot,Content felt outdated
+2026-10-23 11:26,abhinav.sharma@example.com,Abhinav Sharma,DS-OCT26,Data Science,Statistics,Vikram Iyer,5.0,4.0,3.0,4.0,Interactive session,Session was too fast
+2026-10-23 11:30,pooja.joshi@example.com,Pooja Joshi,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,4.0,3.0,4.0,4.0,Interactive session,Start on time
+2026-10-23 11:59,swathi.iyer@example.com,Swathi Iyer,DS-OCT26,Data Science,Statistics,Vikram Iyer,4.0,4.0,5.0,5.0,Good real-world case studies,"Too much theory, less practice"
+2026-10-23 12:14,vivek.verma@example.com,Vivek Verma,DS-OCT26,Data Science,Statistics,Vikram Iyer,3.0,3.0,4.0,3.0,Hands-on exercises were useful,Share assignment solutions
+2026-10-23 12:46,aarav.kumar@example.com,Aarav Kumar,DS-OCT26,Data Science,Statistics,Vikram Iyer,3.0,3.0,3.0,3.0,Trainer answered all doubts,
+2026-10-23 14:09,pranav.gupta@example.com,Pranav Gupta,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,4.0,3.0,2.0,3.0,Clear explanations with examples,Share assignment solutions
+2026-10-23 14:14,rahul.reddy@example.com,Rahul Reddy,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,4.0,4.0,3.0,4.0,Good real-world case studies,Explain concepts more slowly
+2026-10-23 14:40,harsh.patel@example.com,Harsh Patel,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,4.0,4.0,2.0,3.0,Hands-on exercises were useful,More practice problems please
+2026-10-23 14:55,lavanya.shetty@example.com,Lavanya Shetty,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,3.0,4.0,3.0,4.0,Trainer answered all doubts,Session was too fast
+2026-10-23 15:55,karan.verma@example.com,Karan Verma,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,4.0,3.0,3.0,3.0,Hands-on exercises were useful,Share assignment solutions
+2026-10-23 16:05,ishita.bose@example.com,Ishita Bose,DS-OCT26,Data Science,Statistics,Vikram Iyer,5.0,4.0,4.0,4.0,Live coding helped a lot,Session was too fast
+2026-10-23 16:40,karan.patel@example.com,Karan Patel,DS-OCT26,Data Science,Statistics,Vikram Iyer,4.0,3.0,3.0,4.0,Hands-on exercises were useful,Start on time
+2026-10-23 16:52,ritika.kumar@example.com,Ritika Kumar,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,3.0,3.0,3.0,3.0,Good real-world case studies,
+2026-10-23 17:06,swathi.bose@example.com,Swathi Bose,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,4.0,3.0,4.0,3.0,Notes and slides were well organised,Explain concepts more slowly
+2026-10-23 18:32,tejas.verma@example.com,Tejas Verma,DS-OCT26,Data Science,Statistics,Vikram Iyer,5.0,4.0,3.0,4.0,Notes and slides were well organised,Need recordings shared earlier
+2026-10-23 18:33,tejas.naidu@example.com,Tejas Naidu,DS-OCT26,Data Science,Statistics,Vikram Iyer,3.0,4.0,3.0,3.0,Interactive session,Session was too fast
+2026-10-23 18:39,aditya.iyer@example.com,Aditya Iyer,DS-OCT26,Data Science,Statistics,Vikram Iyer,4.0,3.0,5.0,4.0,Trainer answered all doubts,Start on time
+2026-10-23 19:23,swathi.singh@example.com,Swathi Singh,DS-OCT26,Data Science,Statistics,Vikram Iyer,3.0,4.0,4.0,3.0,Live coding helped a lot,Share assignment solutions
+2026-10-23 19:39,divya.sharma@example.com,Divya Sharma,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,3.0,3.0,4.0,4.0,Trainer answered all doubts,Explain concepts more slowly
+2026-10-23 19:43,karan.naidu@example.com,Karan Naidu,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,4.0,3.0,3.0,3.0,Good real-world case studies,Start on time
+2026-10-23 19:45,nandini.verma@example.com,Nandini Verma,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,3.0,2.0,3.0,3.0,Live coding helped a lot,Share assignment solutions
+2026-10-23 20:29,nandini.sharma@example.com,Nandini Sharma,DS-OCT26,Data Science,Statistics,Vikram Iyer,3.0,3.0,3.0,3.0,Interactive session,Start on time
+2026-10-23 21:58,varun.shetty@example.com,Varun Shetty,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,4.0,4.0,3.0,4.0,Liked the quiz at the end,More practice problems please
+2026-10-24 10:18,pallavi.sharma@example.com,Pallavi Sharma,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,3.0,2.0,3.0,3.0,,"Too much theory, less practice"
+2026-10-24 11:09,abhinav.patel@example.com,Abhinav Patel,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,3.0,3.0,3.0,3.0,Clear explanations with examples,
+2026-10-24 12:28,nandini.chowdary@example.com,Nandini Chowdary,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,3.0,2.0,4.0,3.0,Interactive session,Share assignment solutions
+2026-10-24 13:04,kavya.reddy@example.com,Kavya Reddy,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,3.0,4.0,2.0,3.0,Live coding helped a lot,More practice problems please
+2026-10-24 13:05,bhavya.chowdary@example.com,Bhavya Chowdary,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,4.0,3.0,3.0,3.0,Clear explanations with examples,More practice problems please
+2026-10-24 13:20,ishita.sharma@example.com,Ishita Sharma,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,2.0,3.0,4.0,3.0,,Share assignment solutions
+2026-10-24 13:25,harsh.sharma@example.com,Harsh Sharma,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,4.0,3.0,2.0,3.0,,Need recordings shared earlier
+2026-10-24 13:38,rahul.chowdary@example.com,Rahul Chowdary,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,4.0,3.0,4.0,4.0,Clear explanations with examples,Explain concepts more slowly
+2026-10-24 14:00,varun.gupta@example.com,Varun Gupta,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,2.0,2.0,3.0,2.0,Trainer answered all doubts,Could not follow the session at all
+2026-10-24 14:44,rohan.kulkarni@example.com,Rohan Kulkarni,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,4.0,3.0,4.0,4.0,Clear explanations with examples,Need recordings shared earlier
+2026-10-24 15:13,tejas.rao@example.com,Tejas Rao,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,4.0,3.0,4.0,4.0,Trainer answered all doubts,Need recordings shared earlier
+2026-10-24 15:27,diya.patel@example.com,Diya Patel,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,4.0,2.0,2.0,3.0,Good real-world case studies,Start on time
+2026-10-24 15:40,siddharth.rao@example.com,Siddharth Rao,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,4.0,3.0,3.0,4.0,Hands-on exercises were useful,Start on time
+2026-10-24 16:43,pranav.reddy@example.com,Pranav Reddy,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,2.0,3.0,3.0,3.0,Clear explanations with examples,Share assignment solutions
+2026-10-24 16:58,yash.rao@example.com,Yash Rao,DS-OCT26,Data Science,Statistics,Vikram Iyer,3.0,3.0,4.0,3.0,Interactive session,More practice problems please
+2026-10-24 17:09,harsh.mehta@example.com,Harsh Mehta,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,3.0,3.0,3.0,3.0,Trainer answered all doubts,Share assignment solutions
+2026-10-24 17:20,sneha.reddy@example.com,Sneha Reddy,DS-OCT26,Data Science,Statistics,Vikram Iyer,4.0,3.0,4.0,4.0,Good real-world case studies,More practice problems please
+2026-10-24 18:43,sanjana.kumar@example.com,Sanjana Kumar,DS-OCT26,Data Science,Statistics,Vikram Iyer,5.0,4.0,3.0,4.0,,
+2026-10-24 19:20,nikhil.joshi@example.com,Nikhil Joshi,DS-OCT26,Data Science,Statistics,Vikram Iyer,5.0,3.0,4.0,4.0,Trainer answered all doubts,More practice problems please
+2026-10-24 20:05,kavya.bose@example.com,Kavya Bose,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,2.0,3.0,2.0,3.0,Liked the quiz at the end,Explain concepts more slowly
+2026-10-24 21:11,arjun.sharma@example.com,Arjun Sharma,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,4.0,3.0,4.0,4.0,,Explain concepts more slowly
+2026-10-24 21:34,pooja.shetty@example.com,Pooja Shetty,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,3.0,3.0,4.0,4.0,Notes and slides were well organised,Audio was not clear at times
+2026-10-25 10:11,pooja.kulkarni@example.com,Pooja Kulkarni,DS-OCT26,Data Science,Statistics,Vikram Iyer,4.0,4.0,5.0,4.0,,
+2026-10-25 10:22,meera.iyer@example.com,Meera Iyer,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,3.0,4.0,4.0,4.0,Hands-on exercises were useful,Audio was not clear at times
+2026-10-25 10:31,shruti.gupta@example.com,Shruti Gupta,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,3.0,4.0,4.0,4.0,Live coding helped a lot,Start on time
+2026-10-25 10:56,sanjana.kulkarni@example.com,Sanjana Kulkarni,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,3.0,5.0,2.0,3.0,Liked the quiz at the end,Need recordings shared earlier
+2026-10-25 12:12,sravya.patel@example.com,Sravya Patel,DS-OCT26,Data Science,Statistics,Vikram Iyer,3.0,3.0,4.0,4.0,Clear explanations with examples,More practice problems please
+2026-10-25 14:16,swathi.reddy@example.com,Swathi Reddy,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,4.0,3.0,3.0,4.0,Live coding helped a lot,Audio was not clear at times
+2026-10-25 14:17,sanjana.rao@example.com,Sanjana Rao,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,3.0,3.0,2.0,2.0,Interactive session,Content felt outdated
+2026-10-25 14:51,kavya.verma@example.com,Kavya Verma,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,4.0,4.0,4.0,4.0,Interactive session,Share assignment solutions
+2026-10-25 14:57,riya.kulkarni@example.com,Riya Kulkarni,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,5.0,2.0,3.0,3.0,Live coding helped a lot,Explain concepts more slowly
+2026-10-25 15:03,sanjana.pillai@example.com,Sanjana Pillai,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,2.0,3.0,2.0,3.0,,More practice problems please
+2026-10-25 15:35,keerthi.verma@example.com,Keerthi Verma,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,5.0,3.0,4.0,4.0,Liked the quiz at the end,More practice problems please
+2026-10-25 15:49,karan.das@example.com,Karan Das,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,3.0,2.0,2.0,3.0,Good real-world case studies,"Too much theory, less practice"
+2026-10-25 15:57,divya.joshi@example.com,Divya Joshi,FS-OCT26,Full Stack Development,JavaScript,Rahul Sharma,2.0,4.0,3.0,3.0,Liked the quiz at the end,"Too much theory, less practice"
+2026-10-25 16:07,abhinav.mehta@example.com,Abhinav Mehta,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,5.0,2.0,3.0,3.0,Trainer answered all doubts,"Too much theory, less practice"
+2026-10-25 17:08,pranav.joshi@example.com,Pranav Joshi,DS-OCT26,Data Science,Statistics,Vikram Iyer,4.0,5.0,5.0,5.0,Live coding helped a lot,
+2026-10-25 17:31,lavanya.iyer@example.com,Lavanya Iyer,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,2.0,4.0,2.0,3.0,Hands-on exercises were useful,Share assignment solutions
+2026-10-25 17:37,diya.kumar@example.com,Diya Kumar,DS-OCT26,Data Science,Statistics,Vikram Iyer,5.0,3.0,3.0,4.0,,"Too much theory, less practice"
+2026-10-25 18:35,mohit.iyer@example.com,Mohit Iyer,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,2.0,3.0,3.0,3.0,Hands-on exercises were useful,Need recordings shared earlier
+2026-10-25 19:29,anjali.naidu@example.com,Anjali Naidu,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,3.0,4.0,3.0,3.0,Interactive session,Share assignment solutions
+2026-10-25 20:56,arjun.patel@example.com,Arjun Patel,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,3.0,3.0,3.0,3.0,Hands-on exercises were useful,Explain concepts more slowly
+2026-10-25 21:07,anjali.patel@example.com,Anjali Patel,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,3.0,3.0,3.0,3.0,,Need recordings shared earlier
+2026-10-25 21:17,karan.shetty@example.com,Karan Shetty,DM-OCT26,Digital Marketing,Social Media Ads,Arjun Nair,2.0,3.0,3.0,3.0,Interactive session,Explain concepts more slowly
+2026-10-25 21:37,akash.kulkarni@example.com,Akash Kulkarni,DS-OCT26,Data Science,Statistics,Vikram Iyer,3.0,4.0,3.0,3.0,Interactive session,
+2026-10-25 21:51,sanjana.sharma@example.com,Sanjana Sharma,AI-OCT26,AI & ML,ML Fundamentals,Vikram Iyer,4.0,3.0,2.0,3.0,Liked the quiz at the end,Share assignment solutions
+2026-11-01 10:14,karan.verma@example.com,Karan Verma,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,4.0,5.0,4.0,4.0,Live coding helped a lot,"Too much theory, less practice"
+2026-11-01 11:27,rahul.chowdary@example.com,Rahul Chowdary,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,4.0,3.0,3.0,4.0,Interactive session,Share assignment solutions
+2026-11-01 12:07,swathi.bose@example.com,Swathi Bose,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,4.0,3.0,3.0,Hands-on exercises were useful,More practice problems please
+2026-11-01 12:17,rahul.reddy@example.com,Rahul Reddy,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,3.0,3.0,2.0,3.0,Trainer answered all doubts,Explain concepts more slowly
+2026-11-01 13:11,mohit.gupta@example.com,Mohit Gupta,FS-OCT26,Full Stack Development,React,Neha Kapoor,3.0,2.0,3.0,3.0,,More practice problems please
+2026-11-01 13:22,abhinav.mehta@example.com,Abhinav Mehta,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,5.0,5.0,5.0,Trainer answered all doubts,"Too much theory, less practice"
+2026-11-01 13:35,arjun.kumar@example.com,Arjun Kumar,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,5.0,4.0,4.0,Clear explanations with examples,Need recordings shared earlier
+2026-11-01 13:49,arjun.sharma@example.com,Arjun Sharma,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,5.0,5.0,4.0,4.0,Trainer answered all doubts,Session was too fast
+2026-11-01 13:51,pooja.kumar@example.com,Pooja Kumar,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,4.0,3.0,4.0,4.0,Notes and slides were well organised,Explain concepts more slowly
+2026-11-01 14:01,anjali.naidu@example.com,Anjali Naidu,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,4.0,4.0,4.0,Good real-world case studies,More practice problems please
+2026-11-01 15:02,ritika.kumar@example.com,Ritika Kumar,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,4.0,4.0,4.0,4.0,Liked the quiz at the end,Audio was not clear at times
+2026-11-01 15:06,pranav.naidu@example.com,Pranav Naidu,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,5.0,3.0,4.0,4.0,,"Too much theory, less practice"
+2026-11-01 15:40,pooja.kulkarni@example.com,Pooja Kulkarni,DS-OCT26,Data Science,Machine Learning,Ananya Rao,5.0,3.0,3.0,,Live coding helped a lot,"Too much theory, less practice"
+2026-11-01 15:44,rahul.verma@example.com,Rahul Verma,FS-OCT26,Full Stack Development,React,Neha Kapoor,2.0,2.0,1.0,2.0,Trainer answered all doubts,Pace was far too fast
+2026-11-01 15:53,swathi.iyer@example.com,Swathi Iyer,DS-OCT26,Data Science,Machine Learning,Ananya Rao,4.0,4.0,4.0,4.0,Live coding helped a lot,Need recordings shared earlier
+2026-11-01 17:51,pooja.pillai@example.com,Pooja Pillai,DS-OCT26,Data Science,Machine Learning,Ananya Rao,5.0,5.0,5.0,5.0,Interactive session,"Too much theory, less practice"
+2026-11-01 19:34,sanjana.rao@example.com,Sanjana Rao,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,5.0,5.0,3.0,4.0,Live coding helped a lot,Explain concepts more slowly
+2026-11-01 20:10,harsh.kumar@example.com,Harsh Kumar,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,4.0,3.0,3.0,Notes and slides were well organised,Share assignment solutions
+2026-11-01 20:42,shruti.gupta@example.com,Shruti Gupta,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,4.0,4.0,5.0,4.0,Clear explanations with examples,Session was too fast
+2026-11-01 21:02,pallavi.sharma@example.com,Pallavi Sharma,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,3.0,3.0,5.0,4.0,Good real-world case studies,More practice problems please
+2026-11-02 11:23,abhinav.sharma@example.com,Abhinav Sharma,DS-OCT26,Data Science,Machine Learning,Ananya Rao,4.0,5.0,4.0,4.0,Live coding helped a lot,Explain concepts more slowly
+2026-11-02 12:36,sanjana.sharma@example.com,Sanjana Sharma,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,5.0,3.0,4.0,,Session was too fast
+2026-11-02 12:44,bhavya.sharma@example.com,Bhavya Sharma,FS-OCT26,Full Stack Development,React,Neha Kapoor,2.0,1.0,1.0,1.0,Live coding helped a lot,Trainer did not take questions
+2026-11-02 14:19,tejas.joshi@example.com,Tejas Joshi,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,4.0,4.0,4.0,Live coding helped a lot,Audio was not clear at times
+2026-11-02 14:32,siddharth.mehta@example.com,Siddharth Mehta,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,4.0,3.0,4.0,Notes and slides were well organised,"Too much theory, less practice"
+2026-11-02 14:46,sneha.reddy@example.com,Sneha Reddy,DS-OCT26,Data Science,Machine Learning,Ananya Rao,4.0,4.0,4.0,4.0,Live coding helped a lot,
+2026-11-02 14:47,yash.kulkarni@example.com,Yash Kulkarni,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,5.0,4.0,5.0,5.0,Clear explanations with examples,
+2026-11-02 15:09,tejas.verma@example.com,Tejas Verma,DS-OCT26,Data Science,Machine Learning,Ananya Rao,5.0,5.0,4.0,5.0,Interactive session,Audio was not clear at times
+2026-11-02 15:11,yash.mehta@example.com,Yash Mehta,FS-OCT26,Full Stack Development,React,Neha Kapoor,,1.0,2.0,2.0,Hands-on exercises were useful,Trainer did not take questions
+2026-11-02 16:46,nikhil.joshi@example.com,Nikhil Joshi,DS-OCT26,Data Science,Machine Learning,Ananya Rao,4.0,5.0,3.0,4.0,Trainer answered all doubts,Share assignment solutions
+2026-11-02 17:04,aarav.chowdary@example.com,Aarav Chowdary,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,4.0,3.0,4.0,Notes and slides were well organised,Share assignment solutions
+2026-11-02 17:12,vivek.naidu@example.com,Vivek Naidu,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,4.0,3.0,4.0,4.0,Good real-world case studies,Audio was not clear at times
+2026-11-02 18:00,lavanya.shetty@example.com,Lavanya Shetty,FS-OCT26,Full Stack Development,React,Neha Kapoor,3.0,1.0,1.0,2.0,Hands-on exercises were useful,Could not follow the session at all
+2026-11-02 18:31,pooja.joshi@example.com,Pooja Joshi,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,4.0,3.0,4.0,Clear explanations with examples,More practice problems please
+2026-11-02 18:33,siddharth.gupta@example.com,Siddharth Gupta,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,3.0,4.0,3.0,4.0,Trainer answered all doubts,Need recordings shared earlier
+2026-11-02 18:40,nandini.chowdary@example.com,Nandini Chowdary,FS-OCT26,Full Stack Development,React,Neha Kapoor,2.0,3.0,3.0,3.0,Interactive session,Explain concepts more slowly
+2026-11-02 18:41,swathi.pillai@example.com,Swathi Pillai,DS-OCT26,Data Science,Machine Learning,Ananya Rao,5.0,5.0,3.0,4.0,Notes and slides were well organised,"Too much theory, less practice"
+2026-11-02 19:12,lavanya.singh@example.com,Lavanya Singh,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,5.0,4.0,3.0,4.0,Notes and slides were well organised,"Too much theory, less practice"
+2026-11-02 19:14,ishita.sharma@example.com,Ishita Sharma,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,3.0,3.0,3.0,Interactive session,Need recordings shared earlier
+2026-11-02 19:38,nikhil.gupta@example.com,Nikhil Gupta,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,3.0,3.0,3.0,3.0,Live coding helped a lot,Need recordings shared earlier
+2026-11-02 19:43,kavya.reddy@example.com,Kavya Reddy,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,4.0,5.0,4.0,Liked the quiz at the end,Need recordings shared earlier
+2026-11-02 19:45,aditya.iyer@example.com,Aditya Iyer,DS-OCT26,Data Science,Machine Learning,Ananya Rao,3.0,5.0,4.0,4.0,Live coding helped a lot,Session was too fast
+2026-11-02 20:23,karan.patel@example.com,Karan Patel,DS-OCT26,Data Science,Machine Learning,Ananya Rao,4.0,4.0,4.0,4.0,Hands-on exercises were useful,Audio was not clear at times
+2026-11-02 20:24,sanjana.kumar@example.com,Sanjana Kumar,DS-OCT26,Data Science,Machine Learning,Ananya Rao,3.0,4.0,3.0,3.0,,
+2026-11-02 20:25,sanjana.joshi@example.com,Sanjana Joshi,DS-OCT26,Data Science,Machine Learning,Ananya Rao,5.0,4.0,4.0,5.0,Hands-on exercises were useful,Need recordings shared earlier
+2026-11-02 21:40,abhinav.patel@example.com,Abhinav Patel,FS-OCT26,Full Stack Development,React,Neha Kapoor,3.0,3.0,1.0,2.0,Liked the quiz at the end,Trainer did not take questions
+2026-11-02 21:55,sneha.rao@example.com,Sneha Rao,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,3.0,3.0,3.0,3.0,Notes and slides were well organised,
+2026-11-03 10:04,akash.kulkarni@example.com,Akash Kulkarni,DS-OCT26,Data Science,Machine Learning,Ananya Rao,4.0,5.0,4.0,5.0,Live coding helped a lot,Share assignment solutions
+2026-11-03 11:43,shruti.kulkarni@example.com,Shruti Kulkarni,FS-OCT26,Full Stack Development,React,Neha Kapoor,2.0,3.0,3.0,3.0,Clear explanations with examples,
+2026-11-03 12:12,karan.naidu@example.com,Karan Naidu,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,4.0,4.0,3.0,4.0,Trainer answered all doubts,More practice problems please
+2026-11-03 12:14,nandini.sharma@example.com,Nandini Sharma,DS-OCT26,Data Science,Machine Learning,Ananya Rao,4.0,5.0,4.0,4.0,Notes and slides were well organised,Share assignment solutions
+2026-11-03 12:23,karan.das@example.com,Karan Das,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,4.0,4.0,4.0,4.0,,Explain concepts more slowly
+2026-11-03 13:00,riya.kulkarni@example.com,Riya Kulkarni,FS-OCT26,Full Stack Development,React,Neha Kapoor,3.0,3.0,2.0,3.0,Interactive session,"Too much theory, less practice"
+2026-11-03 13:00,harsh.mehta@example.com,Harsh Mehta,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,3.0,3.0,4.0,3.0,Liked the quiz at the end,Share assignment solutions
+2026-11-03 14:04,lavanya.kumar@example.com,Lavanya Kumar,FS-OCT26,Full Stack Development,React,Neha Kapoor,2.0,1.0,2.0,2.0,Liked the quiz at the end,Trainer did not take questions
+2026-11-03 14:07,karan.shetty@example.com,Karan Shetty,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,4.0,3.0,3.0,4.0,Good real-world case studies,"Too much theory, less practice"
+2026-11-03 14:19,varun.chowdary@example.com,Varun Chowdary,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,3.0,4.0,4.0,4.0,Interactive session,Audio was not clear at times
+2026-11-03 14:39,mohit.patel@example.com,Mohit Patel,DS-OCT26,Data Science,Machine Learning,Ananya Rao,5.0,4.0,4.0,4.0,Good real-world case studies,Need recordings shared earlier
+2026-11-03 14:57,swathi.reddy@example.com,Swathi Reddy,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,5.0,3.0,4.0,4.0,Notes and slides were well organised,Session was too fast
+2026-11-03 14:58,mohit.iyer@example.com,Mohit Iyer,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,3.0,3.0,3.0,3.0,Notes and slides were well organised,Explain concepts more slowly
+2026-11-03 15:35,yash.naidu@example.com,Yash Naidu,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,4.0,3.0,4.0,4.0,Good real-world case studies,Audio was not clear at times
+2026-11-03 16:09,sanjana.pillai@example.com,Sanjana Pillai,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,5.0,4.0,4.0,4.0,Liked the quiz at the end,Session was too fast
+2026-11-03 19:06,vivek.verma@example.com,Vivek Verma,DS-OCT26,Data Science,Machine Learning,Ananya Rao,4.0,4.0,4.0,4.0,Liked the quiz at the end,Share assignment solutions
+2026-11-03 19:48,rahul.shetty@example.com,Rahul Shetty,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,5.0,4.0,4.0,4.0,,Share assignment solutions
+2026-11-03 20:02,meera.iyer@example.com,Meera Iyer,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,3.0,3.0,3.0,Hands-on exercises were useful,Need recordings shared earlier
+2026-11-03 20:08,arjun.patel@example.com,Arjun Patel,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,3.0,4.0,4.0,4.0,Clear explanations with examples,More practice problems please
+2026-11-03 20:45,arjun.naidu@example.com,Arjun Naidu,DS-OCT26,Data Science,Machine Learning,Ananya Rao,5.0,3.0,5.0,4.0,Interactive session,Audio was not clear at times
+2026-11-03 20:54,varun.shetty@example.com,Varun Shetty,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,3.0,4.0,4.0,Liked the quiz at the end,Explain concepts more slowly
+2026-11-03 21:00,swathi.mehta@example.com,Swathi Mehta,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,3.0,4.0,4.0,4.0,,Share assignment solutions
+2026-11-03 21:39,sneha.chowdary@example.com,Sneha Chowdary,FS-OCT26,Full Stack Development,React,Neha Kapoor,2.0,3.0,3.0,3.0,Liked the quiz at the end,Audio was not clear at times
+2026-11-04 10:05,lavanya.iyer@example.com,Lavanya Iyer,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,5.0,5.0,3.0,4.0,Good real-world case studies,Start on time
+2026-11-04 10:39,ishita.bose@example.com,Ishita Bose,DS-OCT26,Data Science,Machine Learning,Ananya Rao,3.0,4.0,3.0,4.0,,Audio was not clear at times
+2026-11-04 10:57,lavanya.gupta@example.com,Lavanya Gupta,DS-OCT26,Data Science,Machine Learning,Ananya Rao,4.0,4.0,4.0,4.0,Hands-on exercises were useful,Start on time
+2026-11-04 12:24,tejas.naidu@example.com,Tejas Naidu,DS-OCT26,Data Science,Machine Learning,Ananya Rao,4.0,3.0,4.0,4.0,Interactive session,Session was too fast
+2026-11-04 12:39,manish.singh@example.com,Manish Singh,FS-OCT26,Full Stack Development,React,Neha Kapoor,2.0,3.0,2.0,3.0,Hands-on exercises were useful,More practice problems please
+2026-11-04 16:09,shruti.bose@example.com,Shruti Bose,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,4.0,4.0,3.0,3.0,Clear explanations with examples,"Too much theory, less practice"
+2026-11-04 16:18,vivek.das@example.com,Vivek Das,DS-OCT26,Data Science,Machine Learning,Ananya Rao,4.0,4.0,4.0,4.0,,"Too much theory, less practice"
+2026-11-04 16:32,rohan.verma@example.com,Rohan Verma,FS-OCT26,Full Stack Development,React,Neha Kapoor,2.0,2.0,2.0,2.0,,Could not follow the session at all
+2026-11-04 17:14,varun.gupta@example.com,Varun Gupta,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,5.0,4.0,4.0,5.0,Live coding helped a lot,Session was too fast
+2026-11-04 17:18,gautham.gupta@example.com,Gautham Gupta,FS-OCT26,Full Stack Development,React,Neha Kapoor,3.0,2.0,3.0,2.0,Live coding helped a lot,Content felt outdated
+2026-11-04 17:37,harsh.patel@example.com,Harsh Patel,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,4.0,4.0,2.0,3.0,,Start on time
+2026-11-04 17:56,rahul.sharma@example.com,Rahul Sharma,FS-OCT26,Full Stack Development,React,Neha Kapoor,2.0,3.0,3.0,3.0,Hands-on exercises were useful,
+2026-11-04 18:28,swathi.patel@example.com,Swathi Patel,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,5.0,5.0,3.0,4.0,Liked the quiz at the end,Audio was not clear at times
+2026-11-04 18:36,sanjana.kulkarni@example.com,Sanjana Kulkarni,FS-OCT26,Full Stack Development,React,Neha Kapoor,3.0,1.0,2.0,2.0,Liked the quiz at the end,Content felt outdated
+2026-11-04 18:36,diya.kumar@example.com,Diya Kumar,DS-OCT26,Data Science,Machine Learning,Ananya Rao,5.0,3.0,4.0,4.0,Clear explanations with examples,
+2026-11-04 18:43,karan.singh@example.com,Karan Singh,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,3.0,3.0,5.0,4.0,Clear explanations with examples,
+2026-11-04 18:51,yash.rao@example.com,Yash Rao,DS-OCT26,Data Science,Machine Learning,Ananya Rao,5.0,4.0,3.0,4.0,Good real-world case studies,
+2026-11-04 19:01,aarav.kumar@example.com,Aarav Kumar,DS-OCT26,Data Science,Machine Learning,Ananya Rao,3.0,3.0,3.0,3.0,Clear explanations with examples,
+2026-11-04 20:16,diya.patel@example.com,Diya Patel,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,4.0,4.0,3.0,4.0,Good real-world case studies,Session was too fast
+2026-11-04 20:17,nandini.verma@example.com,Nandini Verma,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,5.0,3.0,3.0,4.0,Clear explanations with examples,Audio was not clear at times
+2026-11-04 20:37,divya.sharma@example.com,Divya Sharma,DM-OCT26,Digital Marketing,Google Analytics,Priya Menon,3.0,3.0,4.0,3.0,Clear explanations with examples,Share assignment solutions
+2026-11-04 21:10,lavanya.reddy@example.com,Lavanya Reddy,AI-OCT26,AI & ML,Deep Learning,Karthik Reddy,4.0,4.0,3.0,3.0,Trainer answered all doubts,Audio was not clear at times
+2026-11-09 11:32,mohit.mehta@example.com,Mohit Mehta,DM-NOV26,Digital Marketing,SEO,Priya Menon,3.0,3.0,5.0,4.0,Live coding helped a lot,Share assignment solutions
+2026-11-09 11:35,pooja.gupta@example.com,Pooja Gupta,DM-NOV26,Digital Marketing,SEO,Priya Menon,3.0,4.0,4.0,4.0,Clear explanations with examples,Need recordings shared earlier
+2026-11-09 12:36,varun.rao@example.com,Varun Rao,DS-NOV26,Data Science,Python Basics,Ananya Rao,5.0,3.0,5.0,5.0,Hands-on exercises were useful,Audio was not clear at times
+2026-11-09 13:09,bhavya.mehta@example.com,Bhavya Mehta,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,5.0,3.0,4.0,4.0,,"Too much theory, less practice"
+2026-11-09 13:57,divya.chowdary@example.com,Divya Chowdary,AI-NOV26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,5.0,4.0,4.0,Good real-world case studies,
+2026-11-09 14:21,anjali.gupta@example.com,Anjali Gupta,DS-NOV26,Data Science,Python Basics,Ananya Rao,3.0,3.0,4.0,3.0,,Need recordings shared earlier
+2026-11-09 15:23,aarav.joshi@example.com,Aarav Joshi,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,4.0,3.0,4.0,4.0,Live coding helped a lot,Session was too fast
+2026-11-09 16:07,rahul.bose@example.com,Rahul Bose,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,4.0,5.0,3.0,4.0,Interactive session,Session was too fast
+2026-11-09 16:29,pallavi.pillai@example.com,Pallavi Pillai,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,3.0,3.0,3.0,3.0,Hands-on exercises were useful,Session was too fast
+2026-11-09 18:19,gautham.naidu@example.com,Gautham Naidu,DS-NOV26,Data Science,Python Basics,Ananya Rao,5.0,4.0,3.0,4.0,Hands-on exercises were useful,Audio was not clear at times
+2026-11-09 18:26,sanjana.reddy@example.com,Sanjana Reddy,DS-NOV26,Data Science,Python Basics,Ananya Rao,4.0,3.0,5.0,4.0,Interactive session,"Too much theory, less practice"
+2026-11-09 19:15,akash.joshi@example.com,Akash Joshi,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,3.0,3.0,3.0,3.0,Good real-world case studies,Need recordings shared earlier
+2026-11-09 20:40,shruti.singh@example.com,Shruti Singh,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,3.0,3.0,3.0,3.0,Clear explanations with examples,Share assignment solutions
+2026-11-09 20:59,lavanya.kulkarni@example.com,Lavanya Kulkarni,DS-NOV26,Data Science,Python Basics,Ananya Rao,4.0,3.0,4.0,4.0,Interactive session,Need recordings shared earlier
+2026-11-10 11:32,manish.pillai@example.com,Manish Pillai,AI-NOV26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,4.0,3.0,3.0,Interactive session,Start on time
+2026-11-10 11:52,rohan.joshi@example.com,Rohan Joshi,AI-NOV26,AI & ML,Prompt Engineering,Karthik Reddy,5.0,5.0,5.0,5.0,Hands-on exercises were useful,More practice problems please
+2026-11-10 12:08,yash.das@example.com,Yash Das,DM-NOV26,Digital Marketing,SEO,Priya Menon,3.0,5.0,4.0,4.0,Good real-world case studies,Audio was not clear at times
+2026-11-10 12:36,arjun.rao@example.com,Arjun Rao,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,4.0,3.0,4.0,4.0,Interactive session,More practice problems please
+2026-11-10 12:54,meera.mehta@example.com,Meera Mehta,DM-NOV26,Digital Marketing,SEO,Priya Menon,4.0,5.0,5.0,4.0,,
+2026-11-10 14:05,harsh.gupta@example.com,Harsh Gupta,AI-NOV26,AI & ML,Prompt Engineering,Karthik Reddy,5.0,5.0,5.0,5.0,,Session was too fast
+2026-11-10 14:36,bhavya.joshi@example.com,Bhavya Joshi,DS-NOV26,Data Science,Python Basics,Ananya Rao,3.0,5.0,5.0,5.0,Trainer answered all doubts,Need recordings shared earlier
+2026-11-10 15:13,rahul.singh@example.com,Rahul Singh,DS-NOV26,Data Science,Python Basics,Ananya Rao,4.0,4.0,4.0,4.0,Trainer answered all doubts,Share assignment solutions
+2026-11-10 16:02,sravya.reddy@example.com,Sravya Reddy,DS-NOV26,Data Science,Python Basics,Ananya Rao,5.0,4.0,3.0,4.0,Hands-on exercises were useful,Audio was not clear at times
+2026-11-10 16:03,harsh.chowdary@example.com,Harsh Chowdary,DS-NOV26,Data Science,Python Basics,Ananya Rao,3.0,3.0,4.0,4.0,Notes and slides were well organised,
+2026-11-10 16:10,akash.mehta@example.com,Akash Mehta,DS-NOV26,Data Science,Python Basics,Ananya Rao,5.0,3.0,5.0,5.0,Notes and slides were well organised,Audio was not clear at times
+2026-11-10 17:31,meera.reddy@example.com,Meera Reddy,DM-NOV26,Digital Marketing,SEO,Priya Menon,4.0,5.0,3.0,4.0,Interactive session,More practice problems please
+2026-11-10 17:39,abhinav.shetty@example.com,Abhinav Shetty,DM-NOV26,Digital Marketing,SEO,Priya Menon,4.0,3.0,4.0,4.0,,Session was too fast
+2026-11-10 17:46,sai.iyer@example.com,Sai Iyer,AI-NOV26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,5.0,3.0,4.0,Interactive session,
+2026-11-10 18:19,meera.shetty@example.com,Meera Shetty,AI-NOV26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,3.0,4.0,4.0,,Session was too fast
+2026-11-10 18:25,pallavi.iyer@example.com,Pallavi Iyer,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,3.0,4.0,2.0,3.0,Liked the quiz at the end,"Too much theory, less practice"
+2026-11-10 18:33,aarav.bose@example.com,Aarav Bose,AI-NOV26,AI & ML,Prompt Engineering,Karthik Reddy,3.0,3.0,3.0,3.0,Liked the quiz at the end,Share assignment solutions
+2026-11-10 19:32,anjali.das@example.com,Anjali Das,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,5.0,3.0,4.0,4.0,Good real-world case studies,"Too much theory, less practice"
+2026-11-11 10:50,keerthi.chowdary@example.com,Keerthi Chowdary,DS-NOV26,Data Science,Python Basics,Ananya Rao,3.0,3.0,4.0,4.0,Good real-world case studies,Share assignment solutions
+2026-11-11 11:27,yash.kumar@example.com,Yash Kumar,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,4.0,3.0,4.0,4.0,Clear explanations with examples,More practice problems please
+2026-11-11 11:33,arjun.chowdary@example.com,Arjun Chowdary,AI-NOV26,AI & ML,Prompt Engineering,Karthik Reddy,5.0,5.0,3.0,4.0,Notes and slides were well organised,Share assignment solutions
+2026-11-11 12:38,varun.bose@example.com,Varun Bose,DM-NOV26,Digital Marketing,SEO,Priya Menon,5.0,5.0,4.0,5.0,Liked the quiz at the end,Need recordings shared earlier
+2026-11-11 13:12,riya.rao@example.com,Riya Rao,DS-NOV26,Data Science,Python Basics,Ananya Rao,4.0,3.0,3.0,3.0,Live coding helped a lot,Share assignment solutions
+2026-11-11 13:40,arjun.mehta@example.com,Arjun Mehta,AI-NOV26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,4.0,4.0,4.0,Trainer answered all doubts,Need recordings shared earlier
+2026-11-11 14:39,akash.shetty@example.com,Akash Shetty,DS-NOV26,Data Science,Python Basics,Ananya Rao,5.0,3.0,4.0,4.0,,
+2026-11-11 16:11,swathi.rao@example.com,Swathi Rao,DS-NOV26,Data Science,Python Basics,Ananya Rao,5.0,5.0,4.0,5.0,Liked the quiz at the end,
+2026-11-11 16:34,tejas.kumar@example.com,Tejas Kumar,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,4.0,5.0,4.0,4.0,Hands-on exercises were useful,
+2026-11-11 17:11,ritika.joshi@example.com,Ritika Joshi,DM-NOV26,Digital Marketing,SEO,Priya Menon,5.0,3.0,5.0,4.0,Interactive session,Audio was not clear at times
+2026-11-11 18:03,swathi.joshi@example.com,Swathi Joshi,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,3.0,3.0,3.0,3.0,Live coding helped a lot,More practice problems please
+2026-11-11 20:24,pallavi.naidu@example.com,Pallavi Naidu,DS-NOV26,Data Science,Python Basics,Ananya Rao,5.0,5.0,5.0,5.0,Hands-on exercises were useful,
+2026-11-12 11:28,sneha.pillai@example.com,Sneha Pillai,AI-NOV26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,5.0,4.0,4.0,Clear explanations with examples,
+2026-11-12 14:05,divya.shetty@example.com,Divya Shetty,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,3.0,4.0,4.0,4.0,Good real-world case studies,Share assignment solutions
+2026-11-12 14:49,harsh.verma@example.com,Harsh Verma,AI-NOV26,AI & ML,Prompt Engineering,Karthik Reddy,3.0,5.0,3.0,4.0,Interactive session,Start on time
+2026-11-12 16:49,pooja.singh@example.com,Pooja Singh,DS-NOV26,Data Science,Python Basics,Ananya Rao,3.0,5.0,4.0,4.0,Trainer answered all doubts,Need recordings shared earlier
+2026-11-12 17:03,shruti.iyer@example.com,Shruti Iyer,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,5.0,4.0,3.0,4.0,Hands-on exercises were useful,Audio was not clear at times
+2026-11-12 17:21,sanjana.mehta@example.com,Sanjana Mehta,DS-NOV26,Data Science,Python Basics,Ananya Rao,5.0,4.0,4.0,4.0,Good real-world case studies,Start on time
+2026-11-12 18:50,mohit.pillai@example.com,Mohit Pillai,AI-NOV26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,4.0,4.0,4.0,Interactive session,"Too much theory, less practice"
+2026-11-12 20:25,siddharth.bose@example.com,Siddharth Bose,FS-NOV26,Full Stack Development,HTML & CSS,Rahul Sharma,4.0,5.0,3.0,4.0,Live coding helped a lot,Share assignment solutions
+2026-11-12 20:29,ishita.kumar@example.com,Ishita Kumar,DS-NOV26,Data Science,Python Basics,Ananya Rao,5.0,5.0,3.0,4.0,Liked the quiz at the end,Explain concepts more slowly
+2026-11-12 20:40,keerthi.pillai@example.com,Keerthi Pillai,AI-NOV26,AI & ML,Prompt Engineering,Karthik Reddy,4.0,4.0,4.0,4.0,Live coding helped a lot,
+2026-11-12 21:34,ishita.joshi@example.com,Ishita Joshi,AI-NOV26,AI & ML,Prompt Engineering,Karthik Reddy,3.0,5.0,4.0,4.0,Hands-on exercises were useful,Session was too fast
+2026-11-19 10:23,arjun.mehta@example.com,Arjun Mehta,AI-NOV26,AI & ML,ML Fundamentals,Sameer Khan,3.0,2.0,2.0,3.0,Hands-on exercises were useful,Share assignment solutions
+2026-11-19 11:26,mohit.mehta@example.com,Mohit Mehta,DM-NOV26,Digital Marketing,Social Media Ads,Arjun Nair,2.0,4.0,3.0,3.0,Liked the quiz at the end,Share assignment solutions
+2026-11-19 12:40,akash.mehta@example.com,Akash Mehta,DS-NOV26,Data Science,Statistics,Vikram Iyer,5.0,5.0,3.0,4.0,Clear explanations with examples,Need recordings shared earlier
+2026-11-19 12:58,karan.iyer@example.com,Karan Iyer,DM-NOV26,Digital Marketing,Social Media Ads,Arjun Nair,5.0,4.0,3.0,4.0,Hands-on exercises were useful,
+2026-11-19 14:41,harsh.verma@example.com,Harsh Verma,AI-NOV26,AI & ML,ML Fundamentals,Sameer Khan,3.0,4.0,2.0,3.0,Notes and slides were well organised,More practice problems please
+2026-11-19 14:46,pallavi.naidu@example.com,Pallavi Naidu,DS-NOV26,Data Science,Statistics,Vikram Iyer,4.0,5.0,3.0,4.0,Live coding helped a lot,Audio was not clear at times
+2026-11-19 15:09,pallavi.pillai@example.com,Pallavi Pillai,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,5.0,4.0,4.0,4.0,Clear explanations with examples,Share assignment solutions
+2026-11-19 16:01,swathi.chowdary@example.com,Swathi Chowdary,AI-NOV26,AI & ML,ML Fundamentals,Sameer Khan,3.0,3.0,3.0,3.0,Live coding helped a lot,Audio was not clear at times
+2026-11-19 16:11,aarav.rao@example.com,Aarav Rao,DS-NOV26,Data Science,Statistics,Vikram Iyer,4.0,4.0,4.0,4.0,Clear explanations with examples,Explain concepts more slowly
+2026-11-19 16:14,bhavya.gupta@example.com,Bhavya Gupta,AI-NOV26,AI & ML,ML Fundamentals,Sameer Khan,3.0,3.0,2.0,3.0,Liked the quiz at the end,Audio was not clear at times
+2026-11-19 16:19,divya.gupta@example.com,Divya Gupta,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,4.0,4.0,2.0,4.0,Interactive session,More practice problems please
+2026-11-19 17:43,keerthi.sharma@example.com,Keerthi Sharma,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,4.0,3.0,3.0,3.0,Liked the quiz at the end,More practice problems please
+2026-11-19 17:44,sanjana.singh@example.com,Sanjana Singh,DS-NOV26,Data Science,Statistics,Vikram Iyer,3.0,4.0,3.0,3.0,Hands-on exercises were useful,Need recordings shared earlier
+2026-11-19 18:47,anjali.das@example.com,Anjali Das,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,5.0,4.0,3.0,4.0,Live coding helped a lot,Audio was not clear at times
+2026-11-19 18:50,sanjana.reddy@example.com,Sanjana Reddy,DS-NOV26,Data Science,Statistics,Vikram Iyer,3.0,4.0,3.0,3.0,Good real-world case studies,"Too much theory, less practice"
+2026-11-19 20:56,sravya.kulkarni@example.com,Sravya Kulkarni,AI-NOV26,AI & ML,ML Fundamentals,Sameer Khan,2.0,4.0,2.0,3.0,Trainer answered all doubts,
+2026-11-19 21:30,arjun.rao@example.com,Arjun Rao,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,4.0,4.0,5.0,5.0,Trainer answered all doubts,More practice problems please
+2026-11-19 21:32,gautham.mehta@example.com,Gautham Mehta,DM-NOV26,Digital Marketing,Social Media Ads,Arjun Nair,4.0,4.0,4.0,4.0,Interactive session,Explain concepts more slowly
+2026-11-20 10:19,varun.singh@example.com,Varun Singh,DS-NOV26,Data Science,Statistics,Vikram Iyer,3.0,4.0,3.0,3.0,Good real-world case studies,Share assignment solutions
+2026-11-20 10:44,shruti.iyer@example.com,Shruti Iyer,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,3.0,3.0,3.0,3.0,Live coding helped a lot,Share assignment solutions
+2026-11-20 11:08,rahul.singh@example.com,Rahul Singh,DS-NOV26,Data Science,Statistics,Vikram Iyer,3.0,4.0,4.0,3.0,Notes and slides were well organised,Start on time
+2026-11-20 11:45,manish.pillai@example.com,Manish Pillai,AI-NOV26,AI & ML,ML Fundamentals,Sameer Khan,3.0,2.0,2.0,2.0,Liked the quiz at the end,Pace was far too fast
+2026-11-20 11:46,harsh.reddy@example.com,Harsh Reddy,AI-NOV26,AI & ML,ML Fundamentals,Sameer Khan,2.0,2.0,2.0,2.0,Live coding helped a lot,Trainer did not take questions
+2026-11-20 12:10,nandini.singh@example.com,Nandini Singh,AI-NOV26,AI & ML,ML Fundamentals,Sameer Khan,3.0,2.0,3.0,3.0,Interactive session,Audio was not clear at times
+2026-11-20 13:26,swathi.rao@example.com,Swathi Rao,DS-NOV26,Data Science,Statistics,Vikram Iyer,4.0,3.0,3.0,3.0,Live coding helped a lot,Audio was not clear at times
+2026-11-20 13:37,sravya.shetty@example.com,Sravya Shetty,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,3.0,5.0,3.0,3.0,Notes and slides were well organised,More practice problems please
+2026-11-20 14:15,lavanya.kulkarni@example.com,Lavanya Kulkarni,DS-NOV26,Data Science,Statistics,Vikram Iyer,4.0,3.0,4.0,3.0,Interactive session,Audio was not clear at times
+2026-11-20 14:54,gautham.kumar@example.com,Gautham Kumar,DS-NOV26,Data Science,Statistics,Vikram Iyer,5.0,4.0,3.0,4.0,Liked the quiz at the end,Start on time
+2026-11-20 16:58,rahul.bose@example.com,Rahul Bose,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,4.0,3.0,2.0,3.0,Notes and slides were well organised,More practice problems please
+2026-11-20 18:18,meera.shetty@example.com,Meera Shetty,AI-NOV26,AI & ML,ML Fundamentals,Sameer Khan,3.0,2.0,3.0,3.0,Clear explanations with examples,Share assignment solutions
+2026-11-20 20:23,meera.mehta@example.com,Meera Mehta,DM-NOV26,Digital Marketing,Social Media Ads,Arjun Nair,5.0,4.0,2.0,3.0,Live coding helped a lot,Share assignment solutions
+2026-11-21 10:20,riya.rao@example.com,Riya Rao,DS-NOV26,Data Science,Statistics,Vikram Iyer,3.0,3.0,3.0,3.0,Live coding helped a lot,Audio was not clear at times
+2026-11-21 10:37,aarav.bose@example.com,Aarav Bose,AI-NOV26,AI & ML,ML Fundamentals,Sameer Khan,3.0,3.0,3.0,3.0,Hands-on exercises were useful,Explain concepts more slowly
+2026-11-21 10:54,siddharth.bose@example.com,Siddharth Bose,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,3.0,3.0,3.0,3.0,Live coding helped a lot,Explain concepts more slowly
+2026-11-21 11:15,aarav.joshi@example.com,Aarav Joshi,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,4.0,3.0,3.0,3.0,Hands-on exercises were useful,Start on time
+2026-11-21 11:51,sai.shetty@example.com,Sai Shetty,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,5.0,3.0,4.0,4.0,,More practice problems please
+2026-11-21 12:58,pooja.singh@example.com,Pooja Singh,DS-NOV26,Data Science,Statistics,Vikram Iyer,4.0,4.0,3.0,3.0,Notes and slides were well organised,Session was too fast
+2026-11-21 13:48,karan.kulkarni@example.com,Karan Kulkarni,DS-NOV26,Data Science,Statistics,Vikram Iyer,4.0,4.0,2.0,3.0,Liked the quiz at the end,More practice problems please
+2026-11-21 14:43,nikhil.kumar@example.com,Nikhil Kumar,AI-NOV26,AI & ML,ML Fundamentals,Sameer Khan,4.0,2.0,3.0,3.0,Interactive session,Explain concepts more slowly
+2026-11-21 14:46,aditya.joshi@example.com,Aditya Joshi,DM-NOV26,Digital Marketing,Social Media Ads,Arjun Nair,3.0,3.0,3.0,3.0,Good real-world case studies,Share assignment solutions
+2026-11-21 14:56,anjali.gupta@example.com,Anjali Gupta,DS-NOV26,Data Science,Statistics,Vikram Iyer,4.0,2.0,2.0,3.0,Interactive session,
+2026-11-21 15:13,divya.chowdary@example.com,Divya Chowdary,AI-NOV26,AI & ML,ML Fundamentals,Sameer Khan,4.0,2.0,3.0,3.0,Notes and slides were well organised,Start on time
+2026-11-21 17:14,aarav.reddy@example.com,Aarav Reddy,AI-NOV26,AI & ML,ML Fundamentals,Sameer Khan,2.0,3.0,3.0,3.0,Notes and slides were well organised,
+2026-11-21 17:14,abhinav.shetty@example.com,Abhinav Shetty,DM-NOV26,Digital Marketing,Social Media Ads,Arjun Nair,3.0,2.0,4.0,3.0,Interactive session,"Too much theory, less practice"
+2026-11-21 18:08,yash.kumar@example.com,Yash Kumar,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,5.0,3.0,4.0,4.0,Interactive session,Session was too fast
+2026-11-21 18:26,sravya.reddy@example.com,Sravya Reddy,DS-NOV26,Data Science,Statistics,Vikram Iyer,4.0,3.0,4.0,4.0,Hands-on exercises were useful,More practice problems please
+2026-11-21 18:33,aditya.singh@example.com,Aditya Singh,DS-NOV26,Data Science,Statistics,Vikram Iyer,3.0,4.0,3.0,3.0,Interactive session,Explain concepts more slowly
+2026-11-21 21:43,sneha.kulkarni@example.com,Sneha Kulkarni,DM-NOV26,Digital Marketing,Social Media Ads,Arjun Nair,3.0,3.0,4.0,3.0,Live coding helped a lot,Explain concepts more slowly
+2026-11-21 21:46,aarav.shetty@example.com,Aarav Shetty,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,3.0,3.0,4.0,3.0,Hands-on exercises were useful,
+2026-11-21 22:30,sneha.naidu@example.com,Sneha Naidu,AI-NOV26,AI & ML,ML Fundamentals,Sameer Khan,1.0,1.0,2.0,1.0,Good real-world case studies,Trainer did not take questions
+2026-11-22 11:18,bhavya.mehta@example.com,Bhavya Mehta,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,4.0,3.0,3.0,3.0,Live coding helped a lot,"Too much theory, less practice"
+2026-11-22 11:28,abhinav.das@example.com,Abhinav Das,DS-NOV26,Data Science,Statistics,Vikram Iyer,5.0,3.0,4.0,4.0,Hands-on exercises were useful,
+2026-11-22 13:43,akash.joshi@example.com,Akash Joshi,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,4.0,4.0,3.0,4.0,Liked the quiz at the end,
+2026-11-22 17:53,diya.shetty@example.com,Diya Shetty,DS-NOV26,Data Science,Statistics,Vikram Iyer,5.0,4.0,4.0,4.0,,More practice problems please
+2026-11-22 19:05,shruti.das@example.com,Shruti Das,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,4.0,5.0,4.0,4.0,,Need recordings shared earlier
+2026-11-22 19:06,aarav.sharma@example.com,Aarav Sharma,DS-NOV26,Data Science,Statistics,Vikram Iyer,4.0,3.0,4.0,4.0,Notes and slides were well organised,Explain concepts more slowly
+2026-11-22 19:51,nikhil.shetty@example.com,Nikhil Shetty,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,4.0,3.0,4.0,4.0,Trainer answered all doubts,Start on time
+2026-11-22 21:25,tejas.kumar@example.com,Tejas Kumar,FS-NOV26,Full Stack Development,JavaScript,Rahul Sharma,3.0,4.0,3.0,3.0,Clear explanations with examples,Explain concepts more slowly
+2026-11-29 11:43,swathi.joshi@example.com,Swathi Joshi,FS-NOV26,Full Stack Development,React,Rahul Sharma,4.0,3.0,3.0,3.0,Live coding helped a lot,Audio was not clear at times
+2026-11-29 11:58,sravya.reddy@example.com,Sravya Reddy,DS-NOV26,Data Science,Machine Learning,Sameer Khan,2.0,3.0,3.0,3.0,Clear explanations with examples,Audio was not clear at times
+2026-11-29 11:59,arjun.rao@example.com,Arjun Rao,FS-NOV26,Full Stack Development,React,Rahul Sharma,4.0,3.0,5.0,4.0,Clear explanations with examples,Audio was not clear at times
+2026-11-29 12:01,bhavya.mehta@example.com,Bhavya Mehta,FS-NOV26,Full Stack Development,React,Rahul Sharma,4.0,3.0,4.0,4.0,,
+2026-11-29 12:19,sravya.shetty@example.com,Sravya Shetty,FS-NOV26,Full Stack Development,React,Rahul Sharma,3.0,3.0,3.0,3.0,Good real-world case studies,Session was too fast
+2026-11-29 12:53,tejas.kumar@example.com,Tejas Kumar,FS-NOV26,Full Stack Development,React,Rahul Sharma,3.0,4.0,4.0,4.0,Clear explanations with examples,More practice problems please
+2026-11-29 15:03,swathi.rao@example.com,Swathi Rao,DS-NOV26,Data Science,Machine Learning,Sameer Khan,2.0,4.0,2.0,3.0,Clear explanations with examples,More practice problems please
+2026-11-29 15:40,sravya.kulkarni@example.com,Sravya Kulkarni,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,5.0,4.0,4.0,5.0,Clear explanations with examples,More practice problems please
+2026-11-29 16:33,rahul.bose@example.com,Rahul Bose,FS-NOV26,Full Stack Development,React,Rahul Sharma,4.0,3.0,4.0,4.0,Hands-on exercises were useful,Need recordings shared earlier
+2026-11-29 16:35,akash.shetty@example.com,Akash Shetty,DS-NOV26,Data Science,Machine Learning,Sameer Khan,2.0,3.0,2.0,2.0,Good real-world case studies,"Audio kept breaking, could not hear"
+2026-11-29 17:41,diya.naidu@example.com,Diya Naidu,DM-NOV26,Digital Marketing,Google Analytics,Priya Menon,3.0,3.0,3.0,3.0,,
+2026-11-29 18:05,yash.das@example.com,Yash Das,DM-NOV26,Digital Marketing,Google Analytics,Priya Menon,4.0,4.0,3.0,3.0,Notes and slides were well organised,"Too much theory, less practice"
+2026-11-29 18:10,meera.sharma@example.com,Meera Sharma,FS-NOV26,Full Stack Development,React,Rahul Sharma,5.0,2.0,2.0,3.0,Interactive session,Session was too fast
+2026-11-29 18:51,nandini.rao@example.com,Nandini Rao,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,5.0,3.0,4.0,4.0,Hands-on exercises were useful,Explain concepts more slowly
+2026-11-29 18:58,gautham.patel@example.com,Gautham Patel,DS-NOV26,Data Science,Machine Learning,Sameer Khan,2.0,3.0,2.0,2.0,Hands-on exercises were useful,"Audio kept breaking, could not hear"
+2026-11-29 19:31,yash.kumar@example.com,Yash Kumar,FS-NOV26,Full Stack Development,React,Rahul Sharma,4.0,5.0,4.0,5.0,Trainer answered all doubts,Start on time
+2026-11-29 21:31,arjun.chowdary@example.com,Arjun Chowdary,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,3.0,3.0,4.0,3.0,,
+2026-11-30 11:38,sanjana.mehta@example.com,Sanjana Mehta,DS-NOV26,Data Science,Machine Learning,Sameer Khan,3.0,3.0,3.0,3.0,Notes and slides were well organised,Need recordings shared earlier
+2026-11-30 11:41,sneha.pillai@example.com,Sneha Pillai,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,4.0,5.0,4.0,5.0,Notes and slides were well organised,More practice problems please
+2026-11-30 14:16,shruti.singh@example.com,Shruti Singh,FS-NOV26,Full Stack Development,React,Rahul Sharma,3.0,4.0,4.0,4.0,Interactive session,Audio was not clear at times
+2026-11-30 14:48,gautham.naidu@example.com,Gautham Naidu,DS-NOV26,Data Science,Machine Learning,Sameer Khan,2.0,2.0,3.0,2.0,Clear explanations with examples,Pace was far too fast
+2026-11-30 15:02,sravya.joshi@example.com,Sravya Joshi,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,5.0,3.0,3.0,4.0,Liked the quiz at the end,Explain concepts more slowly
+2026-11-30 15:09,diya.joshi@example.com,Diya Joshi,DS-NOV26,Data Science,Machine Learning,Sameer Khan,3.0,3.0,3.0,3.0,Clear explanations with examples,"Too much theory, less practice"
+2026-11-30 16:16,abhinav.das@example.com,Abhinav Das,DS-NOV26,Data Science,Machine Learning,Sameer Khan,2.0,3.0,3.0,3.0,Clear explanations with examples,Share assignment solutions
+2026-11-30 16:19,nikhil.kumar@example.com,Nikhil Kumar,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,4.0,4.0,4.0,4.0,Trainer answered all doubts,
+2026-11-30 17:06,manish.pillai@example.com,Manish Pillai,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,3.0,4.0,4.0,4.0,Clear explanations with examples,Session was too fast
+2026-11-30 17:49,bhavya.kulkarni@example.com,Bhavya Kulkarni,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,4.0,5.0,4.0,5.0,Interactive session,Explain concepts more slowly
+2026-11-30 18:48,yash.sharma@example.com,Yash Sharma,FS-NOV26,Full Stack Development,React,Rahul Sharma,4.0,5.0,4.0,4.0,Interactive session,Session was too fast
+2026-11-30 18:51,aditya.singh@example.com,Aditya Singh,DS-NOV26,Data Science,Machine Learning,Sameer Khan,2.0,2.0,2.0,2.0,Liked the quiz at the end,Trainer did not take questions
+2026-11-30 19:12,mohit.mehta@example.com,Mohit Mehta,DM-NOV26,Digital Marketing,Google Analytics,Priya Menon,4.0,4.0,4.0,4.0,Interactive session,Need recordings shared earlier
+2026-11-30 19:36,mohit.bose@example.com,Mohit Bose,DM-NOV26,Digital Marketing,Google Analytics,Priya Menon,4.0,5.0,4.0,5.0,Clear explanations with examples,Explain concepts more slowly
+2026-11-30 21:03,manish.chowdary@example.com,Manish Chowdary,DM-NOV26,Digital Marketing,Google Analytics,Priya Menon,5.0,5.0,5.0,5.0,Liked the quiz at the end,Audio was not clear at times
+2026-11-30 21:04,aarav.bose@example.com,Aarav Bose,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,4.0,5.0,3.0,4.0,Notes and slides were well organised,Audio was not clear at times
+2026-11-30 21:29,kavya.joshi@example.com,Kavya Joshi,DS-NOV26,Data Science,Machine Learning,Sameer Khan,3.0,4.0,1.0,3.0,Trainer answered all doubts,
+2026-12-01 11:50,anjali.das@example.com,Anjali Das,FS-NOV26,Full Stack Development,React,Rahul Sharma,3.0,3.0,3.0,3.0,Live coding helped a lot,Need recordings shared earlier
+2026-12-01 11:58,aarav.joshi@example.com,Aarav Joshi,FS-NOV26,Full Stack Development,React,Rahul Sharma,3.0,4.0,5.0,4.0,Live coding helped a lot,Need recordings shared earlier
+2026-12-01 12:42,aarav.sharma@example.com,Aarav Sharma,DS-NOV26,Data Science,Machine Learning,Sameer Khan,2.0,2.0,3.0,2.0,Liked the quiz at the end,Could not follow the session at all
+2026-12-01 14:07,sanjana.singh@example.com,Sanjana Singh,DS-NOV26,Data Science,Machine Learning,Sameer Khan,3.0,2.0,2.0,3.0,Notes and slides were well organised,Start on time
+2026-12-01 14:32,sai.shetty@example.com,Sai Shetty,FS-NOV26,Full Stack Development,React,Rahul Sharma,3.0,3.0,4.0,3.0,Hands-on exercises were useful,Audio was not clear at times
+2026-12-01 15:17,rahul.singh@example.com,Rahul Singh,DS-NOV26,Data Science,Machine Learning,Sameer Khan,3.0,3.0,3.0,3.0,Notes and slides were well organised,Need recordings shared earlier
+2026-12-01 15:18,meera.shetty@example.com,Meera Shetty,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,3.0,5.0,4.0,4.0,Interactive session,More practice problems please
+2026-12-01 15:25,aarav.reddy@example.com,Aarav Reddy,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,4.0,4.0,4.0,4.0,,"Too much theory, less practice"
+2026-12-01 16:02,pooja.iyer@example.com,Pooja Iyer,DS-NOV26,Data Science,Machine Learning,Sameer Khan,3.0,4.0,3.0,4.0,Hands-on exercises were useful,Share assignment solutions
+2026-12-01 16:28,harsh.chowdary@example.com,Harsh Chowdary,DS-NOV26,Data Science,Machine Learning,Sameer Khan,2.0,4.0,2.0,3.0,Clear explanations with examples,
+2026-12-01 16:29,karan.kulkarni@example.com,Karan Kulkarni,DS-NOV26,Data Science,Machine Learning,Sameer Khan,3.0,2.0,4.0,3.0,Trainer answered all doubts,Share assignment solutions
+2026-12-01 17:41,mohit.joshi@example.com,Mohit Joshi,FS-NOV26,Full Stack Development,React,Rahul Sharma,3.0,5.0,3.0,3.0,Liked the quiz at the end,"Too much theory, less practice"
+2026-12-01 17:41,bhavya.gupta@example.com,Bhavya Gupta,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,5.0,5.0,4.0,4.0,Good real-world case studies,Session was too fast
+2026-12-01 18:41,pranav.das@example.com,Pranav Das,DM-NOV26,Digital Marketing,Google Analytics,Priya Menon,4.0,4.0,3.0,4.0,,More practice problems please
+2026-12-01 19:07,sai.iyer@example.com,Sai Iyer,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,5.0,4.0,3.0,4.0,,Start on time
+2026-12-01 19:13,riya.rao@example.com,Riya Rao,DS-NOV26,Data Science,Machine Learning,Sameer Khan,2.0,3.0,3.0,2.0,Trainer answered all doubts,Trainer did not take questions
+2026-12-01 19:46,keerthi.sharma@example.com,Keerthi Sharma,FS-NOV26,Full Stack Development,React,Rahul Sharma,3.0,3.0,4.0,3.0,Notes and slides were well organised,More practice problems please
+2026-12-01 19:59,bhavya.iyer@example.com,Bhavya Iyer,DM-NOV26,Digital Marketing,Google Analytics,Priya Menon,5.0,5.0,3.0,4.0,Trainer answered all doubts,More practice problems please
+2026-12-01 20:50,siddharth.bose@example.com,Siddharth Bose,FS-NOV26,Full Stack Development,React,Rahul Sharma,4.0,4.0,4.0,4.0,,Need recordings shared earlier
+2026-12-02 10:33,diya.shetty@example.com,Diya Shetty,DS-NOV26,Data Science,Machine Learning,Sameer Khan,2.0,4.0,3.0,3.0,Trainer answered all doubts,
+2026-12-02 10:57,shruti.iyer@example.com,Shruti Iyer,FS-NOV26,Full Stack Development,React,Rahul Sharma,4.0,3.0,4.0,4.0,,Start on time
+2026-12-02 11:11,rohan.joshi@example.com,Rohan Joshi,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,5.0,3.0,3.0,4.0,Trainer answered all doubts,Share assignment solutions
+2026-12-02 11:56,ishita.joshi@example.com,Ishita Joshi,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,5.0,5.0,4.0,5.0,Clear explanations with examples,
+2026-12-02 12:20,harsh.verma@example.com,Harsh Verma,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,3.0,5.0,4.0,4.0,Trainer answered all doubts,Explain concepts more slowly
+2026-12-02 12:31,pallavi.iyer@example.com,Pallavi Iyer,FS-NOV26,Full Stack Development,React,Rahul Sharma,3.0,4.0,2.0,3.0,Hands-on exercises were useful,
+2026-12-02 13:50,divya.gupta@example.com,Divya Gupta,FS-NOV26,Full Stack Development,React,Rahul Sharma,5.0,3.0,4.0,4.0,Notes and slides were well organised,
+2026-12-02 16:59,aarav.rao@example.com,Aarav Rao,DS-NOV26,Data Science,Machine Learning,Sameer Khan,4.0,2.0,3.0,3.0,Good real-world case studies,Start on time
+2026-12-02 17:01,nandini.singh@example.com,Nandini Singh,AI-NOV26,AI & ML,Deep Learning,Karthik Reddy,5.0,3.0,5.0,5.0,Hands-on exercises were useful,Audio was not clear at times
+2026-12-02 17:40,varun.singh@example.com,Varun Singh,DS-NOV26,Data Science,Machine Learning,Sameer Khan,3.0,4.0,2.0,3.0,Clear explanations with examples,More practice problems please
+2026-12-02 18:14,lavanya.kulkarni@example.com,Lavanya Kulkarni,DS-NOV26,Data Science,Machine Learning,Sameer Khan,4.0,3.0,2.0,3.0,Liked the quiz at the end,Session was too fast
+2026-12-02 18:24,riya.patel@example.com,Riya Patel,DM-NOV26,Digital Marketing,Google Analytics,Priya Menon,3.0,5.0,3.0,3.0,Interactive session,Audio was not clear at times
+2026-12-02 18:47,shruti.reddy@example.com,Shruti Reddy,DM-NOV26,Digital Marketing,Google Analytics,Priya Menon,5.0,5.0,4.0,5.0,Hands-on exercises were useful,Share assignment solutions
+2026-12-02 19:24,varun.rao@example.com,Varun Rao,DS-NOV26,Data Science,Machine Learning,Sameer Khan,2.0,4.0,1.0,2.0,Live coding helped a lot,Trainer did not take questions

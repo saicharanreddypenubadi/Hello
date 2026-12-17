@@ -1,0 +1,21 @@
+Timestamp,Email,Module,Teaching (1-5),Content (1-5),Pace (1-5),Overall (1-5),What did you like?,What can be improved?,Source Row,Reject Reason
+12/11/2026 16:05,,Python Basics,3.0,4.0,3.0,3.0,Trainer answered all doubts,Audio was not clear at times,26,Missing email
+01/11/2026 12:17,rohit.k@example.com,Google Analytics,3.0,3.0,2.0,3.0,Trainer answered all doubts,Explain concepts more slowly,36,Email not registered
+10/11/2026 10:50,shruti.das@example.com,Machine Learning,4.0,4.0,4.0,4.0,Hands-on exercises were useful,Session was too fast,40,Module not in learner's batch
+21/11/2026 14:46,guest123@example.com,Social Media Ads,3.0,3.0,3.0,3.0,Good real-world case studies,Share assignment solutions,107,Email not registered
+13/10/2026 14:13,test.user@example.com,Prompt Engineering,3.0,4.0,3.0,3.0,Live coding helped a lot,Explain concepts more slowly,116,Email not registered
+11/11/2026 17:56,,Python Basics,4.0,5.0,4.0,5.0,Liked the quiz at the end,More practice problems please,200,Missing email
+22/11/2026 10:31,,ML Fundamentals,3.0,2.0,1.0,2.0,Good real-world case studies,Trainer did not take questions,214,Missing email
+21/11/2026 15:13,anita.p@example.com,ML Fundamentals,4.0,2.0,3.0,3.0,Notes and slides were well organised,Start on time,251,Email not registered
+22/10/2026 11:20,,Social Media Ads,2.0,3.0,4.0,3.0,Hands-on exercises were useful,Explain concepts more slowly,313,Missing email
+12/11/2026 11:47,bhavya.gupta@example.com,Statistics,4.0,4.0,5.0,4.0,Clear explanations with examples,Audio was not clear at times,322,Module not in learner's batch
+14/10/2026 14:10,lavanya.reddy@example.com,Python Basics,3.0,3.0,4.0,3.0,Live coding helped a lot,Session was too fast,373,Module not in learner's batch
+2026-10-13 19:02:00,nandini.sharma@example.com,Python Basics,,,,,,,390,Exact duplicate submission
+2026-11-10 19:32:00,anjali.das@example.com,HTML & CSS,,,,,,,15,Exact duplicate submission
+2026-11-19 21:32:00,gautham.mehta@example.com,Social Media Ads,,,,,,,195,Exact duplicate submission
+2026-11-21 14:56:00,anjali.gupta@example.com,Statistics,,,,,,,117,Exact duplicate submission
+2026-11-21 21:43:00,sneha.kulkarni@example.com,Social Media Ads,,,,,,,156,Exact duplicate submission
+2026-10-12 21:47:00,sanjana.kumar@example.com,Python Basics,,,,,,,362,Superseded by a later resubmission
+2026-10-14 15:06:00,sanjana.kulkarni@example.com,HTML & CSS,,,,,,,80,Superseded by a later resubmission
+2026-10-22 11:48:00,karan.singh@example.com,ML Fundamentals,,,,,,,417,Superseded by a later resubmission
+2026-11-21 19:30:00,sneha.naidu@example.com,ML Fundamentals,,,,,,,307,Superseded by a later resubmission
